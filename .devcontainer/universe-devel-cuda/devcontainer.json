@@ -9,7 +9,7 @@
   "hostRequirements": {
     "gpu": true
   },
-  "initializeCommand": "mkdir -p ${localEnv:HOME}/autoware_data && xhost +local:docker",
+  "initializeCommand": "mkdir -p ${localEnv:HOME}/autoware_data",
   "postCreateCommand": "echo 'source /opt/ros/$ROS_DISTRO/setup.bash' >> ~/.bashrc",
   "customizations": {
     "vscode": {
