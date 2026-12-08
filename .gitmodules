@@ -1,0 +1,4 @@
+[submodule "third_party/alpamayo-autoware"]
+	path = third_party/alpamayo-autoware
+	url = git@github.com:Ragenstark/alpamayo-autoware.git
+	branch = alpamayo2.0-edge
