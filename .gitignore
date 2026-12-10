@@ -32,3 +32,6 @@ repositories/autoware-index.repos
 
 # Data
 data/*
+
+# Dependencies
+.autoware-export-deps/*
